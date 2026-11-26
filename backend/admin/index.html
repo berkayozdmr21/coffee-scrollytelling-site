@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Yönetim — Kehribar Kahve</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/admin/admin.css">
+</head>
+<body>
+<main>
+  <section id="giris" class="kutu" hidden>
+    <h1>Kehribar <span>Yönetim</span></h1>
+    <form id="girisForm">
+      <label for="parola">Parola</label>
+      <input id="parola" type="password" autocomplete="current-password" required autofocus>
+      <button type="submit">Giriş yap</button>
+      <p id="girisHata" class="hata" role="alert"></p>
+    </form>
+  </section>
+  <section id="panel" hidden>
+    <header>
+      <h1>Gelen mesajlar <small id="sayac"></small></h1>
+      <div class="araclar">
+        <select id="filtre" aria-label="Filtre"><option value="hepsi">Tümü</option><option value="okunmamis">Okunmamış</option></select>
+        <button id="yenile" type="button">Yenile</button>
+        <button id="cikis" type="button" class="ikincil">Çıkış</button>
+      </div>
+    </header>
+    <p id="bos" hidden>Henüz mesaj yok.</p>
+    <ul id="liste"></ul>
+  </section>
+</main>
+<script src="/admin/admin.js"></script>
+</body>
+</html>

@@ -1,0 +1,24 @@
+*{box-sizing:border-box}
+body{margin:0;background:#150d08;color:#f0e4d2;font:16px/1.5 system-ui,Segoe UI,sans-serif}
+main{max-width:900px;margin:0 auto;padding:32px 18px}
+h1{font-family:Georgia,serif;font-weight:500;margin:0 0 18px}h1 span,h1 small{color:#d99a5b}h1 small{font-size:.55em}
+.kutu{max-width:380px;margin:12vh auto;padding:28px;background:#241710;border:1px solid #4a3224;border-radius:16px}
+label{display:block;margin-bottom:6px;color:#c9b59b}
+input,select{width:100%;padding:12px;border-radius:10px;border:1px solid #5b3d2a;background:#120a06;color:inherit;font:inherit}
+select{width:auto}
+button{padding:11px 18px;border:0;border-radius:999px;background:#d99a5b;color:#1a0e07;font:inherit;font-weight:600;cursor:pointer}
+button:hover{background:#efb678}button:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid #efb678;outline-offset:2px}
+.kutu button{margin-top:14px;width:100%}
+.ikincil{background:transparent;color:#d99a5b;border:1px solid #6b4a33}.ikincil:hover{background:#2e1d13}
+.hata{color:#ff9d8a;min-height:1.4em;margin:10px 0 0}
+header{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;align-items:center;margin-bottom:18px}
+.araclar{display:flex;gap:8px;align-items:center}
+ul{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+li{background:#241710;border:1px solid #3e2819;border-radius:14px;padding:16px 18px}
+li.yeni{border-left:4px solid #d99a5b}
+li .ust{display:flex;flex-wrap:wrap;gap:6px 14px;justify-content:space-between;color:#c9b59b;font-size:.9rem}
+li .ad{font-weight:700;color:#f6ead8}li .etiket{font-size:.72rem;padding:2px 8px;border-radius:99px;background:#3b2616;color:#efb678;margin-left:6px}
+li .konu{margin:8px 0 2px;color:#efb678}li pre{white-space:pre-wrap;word-break:break-word;margin:6px 0 12px;font:inherit}
+li .islem{display:flex;gap:8px}li .islem button{padding:7px 14px;font-size:.88rem}
+.sil{background:#7b2c20;color:#fff}.sil:hover{background:#a33a2b}
+a{color:#efb678}
